@@ -1,6 +1,6 @@
 # Hi, I'm Abdirahman Mohamed 👋
 
-**Computer Science Student | Full-Stack Web & Software Developer**
+**CS Student | Full-Stack Web & Software Developer**
 
 I build full-stack web applications and object-oriented software systems using TypeScript, Next.js, Java, and C++. Focused on writing clean, maintainable code and building practical solutions for real-world problems.
 
