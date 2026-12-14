@@ -5,7 +5,6 @@
 I build full-stack web applications and object-oriented software systems using TypeScript, Next.js, Java, and C++. Focused on writing clean, maintainable code and building practical solutions for real-world problems.
 
 - 🎓 B.Sc. CS Student
-- 🔭 Currently building a **Bus Booking & Reservation System** (`bus-ticketing-app`) with Next.js & PostgreSQL
 - 🌱 Exploring **Database Systems, OOP Architecture, and AI Governance**
 - 🤝 Open to **Software Engineering Internships, Remote Collaborations, and Open-Source Projects**
 
